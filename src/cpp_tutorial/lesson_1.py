@@ -19,7 +19,7 @@ int main() {
     st.markdown("""
 Don't worry if you don't understand everything right away. For now, we will just focus on how to RUN the program.
 
-First, check your OS. Only Windows, Mac and Linux are supported.
+First, check your OS. Only Windows is supported.
 
 If you are using something else, you can go to the online W3Schools C++ compiler: https://www.w3schools.com/cpp/cpp_compiler.asp 
 
